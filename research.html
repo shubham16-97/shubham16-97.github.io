@@ -1,179 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Research | Shubham Kukreja</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic research, scientific computing, data science and quantitative modeling projects.">
+  <title>Research & Projects | Shubham Kukreja</title>
+  <link rel="stylesheet" href="portfolio.css">
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <nav class="navbar">
-      <a href="index.html" class="nav-name">Shubham Kukreja</a>
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="talks.html">Talks</a>
-        <a href="cv.html">CV</a>
-      </div>
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="nav-name" href="index.html">Shubham Kukreja</a>
+      <div class="nav-links"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research &amp; Projects</a><a href="publications.html">Publications</a><a href="talks.html">Talks</a><a href="cv.html">CV</a></div>
     </nav>
   </header>
+  <main id="main" class="container">
 
-  <main class="container">
-
-    <section>
-      <h1>Research & Quantitative Work</h1>
-
-      <p>
-        My work combines analytical modeling, quantum field theory, renormalization group
-        methods, asymptotic analysis, and scientific computing to study complex interacting
-        systems. My primary academic research is in theoretical condensed matter physics,
-        with a focus on non-Fermi liquids, quantum critical metals, and superconducting
-        instabilities. I am also interested in applying mathematical modeling and computational
-        methods to problems in quantitative finance, including stochastic volatility models,
-        derivative pricing, and nonlinear time-series analysis.
-      </p>
-    </section>
-
-    <section>
-      <h2>Academic Research</h2>
-
-      <div class="card">
-        <h3>Non-Fermi Liquids with Hot Fermi Surfaces</h3>
-        <p>
-          A major focus of my research is the theoretical description of metallic states
-          without long-lived Landau quasiparticles. These systems arise naturally near
-          quantum critical points, where low-energy fermions interact strongly with collective
-          bosonic modes. My work develops analytical descriptions of non-Fermi liquids with
-          hot Fermi surfaces, going beyond conventional patch theories by treating the full
-          angular structure of the Fermi surface.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Projective Fixed Points</h3>
-        <p>
-          In quantum critical metals, the growth of the Fermi momentum can modify the usual
-          notion of scale invariance. I developed the concept of projective fixed points to
-          describe RG flows that remain universal even when conventional fixed points are
-          insufficient. This framework clarifies how scaling, relevance, and universality
-          should be understood in non-Fermi-liquid field theories with an evolving Fermi
-          surface.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Classification of Non-Fermi Liquids</h3>
-        <p>
-          My recent work develops a unified classification of non-Fermi liquids with hot
-          Fermi surfaces based on their superconducting fluctuations and angular interaction
-          structure. This framework organizes stable non-Fermi liquids, critical non-Fermi
-          liquids, and superconducting phases into a broader landscape of universality
-          classes.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>Superconductivity Near Quantum Criticality</h3>
-        <p>
-          I study how pairing interactions evolve in strongly interacting metallic states,
-          where the conventional BCS description must be generalized. This includes
-          angle-resolved pairing vertices, Cooper-channel renormalization, superconducting
-          susceptibilities, and the onset of pairing instabilities in systems without
-          conventional quasiparticles.
-        </p>
+    <section class="page-intro"><h1>Research &amp; projects</h1><p class="intro">Developing theories, implementing numerical methods, and validating models against analytical benchmarks or empirical evidence.</p></section>
+    <section id="physics">
+      <div class="section-heading"><h2>Theoretical quantum physics</h2><a href="publications.html">Publications →</a></div>
+      <div class="research-list">
+        <article><h3>Generalized scale invariance</h3><p>Co-developed projective fixed points: a generalization of renormalization-group fixed points that accounts for the evolving Fermi momentum and captures universal low-energy behavior across an entire quantum-critical Fermi surface.</p></article>
+        <article><h3>Classification of quantum-critical metals</h3><p>Constructed a classification into seven superuniversality classes based on the topology of projective fixed-point flows in a controlled weak-coupling regime. The framework distinguishes stable metallic states and superconducting instabilities, and predicts pairing symmetries and transition scales.</p></article>
+        <article><h3>Beyond perturbation theory</h3><p>Extended the classification to strongly interacting non-Fermi liquids in two spatial dimensions using a controlled non-perturbative low-energy limit. This establishes universal superconducting phase diagrams even where conventional weak-coupling methods are insufficient.</p></article>
       </div>
     </section>
-
-    <section>
-      <h2>Technical Methods</h2>
-
-      <p>
-        My research uses a combination of exact analytical methods, asymptotic techniques,
-        and computational tools. These methods are useful not only in many-body physics, but
-        also in broader quantitative modeling problems involving nonlinear dynamics,
-        stochastic processes, and high-dimensional interacting systems.
-      </p>
-
+    <section id="projects">
+      <h2>Computational physics &amp; applied research</h2>
       <div class="cards">
-        <div class="card">
-          <h3>Analytical Toolkit</h3>
-          <p>
-            Quantum field theory, renormalization group, functional RG, diagrammatic
-            perturbation theory, Callan-Symanzik equations, composite operator
-            renormalization, asymptotic analysis, integral equations, and matrix Riccati
-            equations.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Computational Toolkit</h3>
-          <p>
-            Python, NumPy, SciPy, pandas, Mathematica, LaTeX, numerical integration,
-            Monte Carlo simulation, data analysis, visualization, and scientific computing.
-          </p>
-        </div>
+        <article class="card"><p class="eyebrow">Quantum dynamics · 2020–2021</p><h3>High-harmonic generation in graphene</h3><p>Constructed electronic band structures with a 37-dimensional plane-wave Bloch basis and benchmarked against tight-binding results. Implemented a Numba-accelerated RK4 Schrödinger solver, investigating 2,500 momentum points, 40 field amplitudes and three polarizations. Incorporated experimental pulse and spot-size parameters to connect simulated spectra with optical measurements.</p><a href="https://github.com/shubham16-97/HHG_Graphene">Code &amp; notebook ↗</a></article>
+        <article class="card"><p class="eyebrow">Industrial R&amp;D · 2019–2021</p><h3>Ultrasonic weld quality assessment</h3><p>At the Institute for Diagnostic Imaging Research, completed a year-long co-op and was retained as a part-time research assistant. Developed ultrasonic signal-processing and machine-learning workflows for weld classification, and compared finite-element simulations of spot-weld formation with experimental observations.</p></article>
+        <article class="card"><p class="eyebrow">Numerical simulation · 2021</p><h3>White dwarf &amp; neutron star structure</h3><p>Implemented Newtonian and relativistic stellar-structure solvers using fourth-order Runge–Kutta integration. Investigated 15,000 initial-pressure conditions and reproduced a published Fermi-gas benchmark.</p><a href="https://github.com/shubham16-97/White-Dwarf-and-Neutron-Stars">Code &amp; notebook ↗</a></article>
+        <article class="card"><p class="eyebrow">Scientific computing · 2021–2026</p><h3>Functional renormalization-group solvers</h3><p>Developed Python solvers for coupled nonlinear equations to compute fixed points, scaling behavior and instabilities. Tested analytical predictions, numerical convergence and sensitivity to physical parameters.</p><a href="https://arxiv.org/abs/2601.21047">Paper &amp; accompanying numerical source ↗</a></article>
       </div>
     </section>
-
     <section>
-      <h2>Quantitative Projects</h2>
-
+      <h2>Data science &amp; quantitative finance</h2>
       <div class="cards">
-        <div class="card">
-          <h3>Stochastic Local Volatility Pricing Engine</h3>
-          <p>
-            Built a prototype Monte Carlo pricing engine for stochastic/local volatility
-            models, including simulation of asset paths, option pricing, implied volatility
-            inversion, and visualization of volatility smiles. This project connects
-            numerical SDE methods, derivative pricing, and model calibration.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3>Takens Embedding for FX Time Series</h3>
-          <p>
-            Applied nonlinear time-series methods to foreign exchange data using
-            delay-coordinate embedding, nearest-neighbor forecasting, and out-of-sample
-            validation. The project explored whether reconstructed state-space dynamics can
-            capture short-horizon structure in currency movements.
-          </p>
-        </div>
+        <article class="card"><p class="eyebrow">Machine learning · 2026</p><h3>Construction cycle-time prediction</h3><p class="metric">47% lower MAE and RMSE</p><p>Benchmarked seven statistical and machine-learning models on over 4,000 observations. CatBoost reduced both errors relative to a floor-plan baseline on held-out 2025 data, using chronological validation.</p></article>
+        <article class="card"><p class="eyebrow">Time series · 2026</p><h3>Nonlinear FX forecasting</h3><p class="metric">26,790 observations · 10 FX series</p><p>Used Takens delay-coordinate embedding, mutual-information delay selection and nearest-neighbor regression. Evaluated short-horizon forecasts with expanding-window validation, RMSE and pip-based diagnostics.</p></article>
+        <article class="card"><p class="eyebrow">Financial engineering · 2026</p><h3>Stochastic-local volatility pricing engine</h3><p class="metric">200,000 paths · 1,000 time steps</p><p>Built a modular Monte Carlo framework for GBM, Heston and local volatility models. Implemented risk-neutral option pricing, implied volatility inversion, iterative leverage calibration and Black–Scholes benchmark tests.</p></article>
       </div>
     </section>
-
     <section>
-      <h2>Current Directions</h2>
-
-      <ul>
-        <li>Momentum-dependent pairing susceptibility in non-Fermi liquids</li>
-        <li>Optical and shear viscosity near quantum criticality</li>
-        <li>Exact RG formulations for pairing interactions</li>
-        <li>Driven and nonequilibrium extensions of non-Fermi-liquid field theories</li>
-        <li>Quantitative modeling of stochastic volatility and nonlinear time series</li>
-      </ul>
+      <h2>Ongoing research directions</h2>
+      <ul class="directions"><li>Transport and viscosity in non-Fermi liquids influenced by universal superconducting fluctuations.</li><li>Exploring bosonic quantum error correction through cat and GKP code simulations.</li><li>Developing a Monte Carlo counterparty-credit-risk exposure model targeting EE, EPE, PFE and CVA.</li></ul>
     </section>
-
     <section>
-      <h2>Research Philosophy</h2>
-
-      <p>
-        I am interested in identifying universal mathematical structures that govern complex
-        interacting systems. Rather than focusing only on a single microscopic model, my work
-        aims to develop analytical and computational frameworks that remain useful across
-        broad classes of many-body systems. This perspective connects quantum field theory,
-        renormalization group methods, nonlinear dynamics, and quantitative modeling into a
-        common language for understanding emergent behavior.
-      </p>
+      <h2>Technical toolkit</h2>
+      <dl class="toolkit">
+        <div><dt>Programming</dt><dd>Python, C++, MATLAB, Mathematica, NumPy, SciPy, pandas, Numba, TensorFlow, CatBoost, Git, Linux</dd></div>
+        <div><dt>Mathematical modeling</dt><dd>Quantum field theory, statistical mechanics, functional RG, asymptotic analysis, ODE/PDE solvers, stochastic processes, optimization</dd></div>
+        <div><dt>Data &amp; validation</dt><dd>Regression, classification, feature engineering, time-series analysis, Monte Carlo, sensitivity analysis, convergence testing</dd></div>
+      </dl>
     </section>
 
   </main>
-
-  <footer>
-    <p>© 2026 Shubham Kukreja. Last updated July 2026.</p>
-  </footer>
-
+  <footer><div class="footer-inner"><span>© 2026 Shubham Kukreja</span><a href="mailto:kukreja.shubham16@gmail.com">Contact</a><span>Updated December 2026</span></div></footer>
 </body>
 </html>
